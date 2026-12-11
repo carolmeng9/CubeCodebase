@@ -14,9 +14,9 @@
 using namespace esp_panel::drivers;
 using namespace esp_panel::board;
 
-static const char *WIFI_SSID = "Carol's iPhone 20 Max Pro Mini S";
-static const char *WIFI_PASS = "icysibelius";
-static const char *MAC_IP = "172.20.10.12";
+static const char *WIFI_SSID = "(insert SSID here)";
+static const char *WIFI_PASS = "(insert password here)";
+static const char *MAC_IP = "(insert IP address here)";
 
 static constexpr uint32_t FETCH_PERIOD_MS = 60000;
 static constexpr uint32_t MINUTE_PERIOD_MS = 10000;

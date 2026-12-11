@@ -3,8 +3,7 @@
 ## Hardware / wiring
 - Board: Waveshare ESP32-S3-Touch-LCD-7 (800x480 RGB LCD, GT911 touch, CH422G IO expander, N16R8).
 - Only wiring: one USB-C cable from the Mac to the **UART** port (CH343 chip). UART1/UART2 switch set to **UART1**. Nothing on UART2.
-- Mac port: `/dev/cu.usbmodem5C930202571` (UART port). The native USB port does not enumerate reliably (shared with CAN), so don't use it.
-- HC-SR04 is scrapped.
+- Mac port: (UART port). The native USB port does not enumerate reliably (shared with CAN), so don't use it.
 
 ## Arduino IDE (Tools menu)
 - Board: ESP32S3 Dev Module (or "Waveshare ESP32-S3-Touch-LCD-7" if listed)
